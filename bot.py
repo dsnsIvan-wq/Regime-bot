@@ -66,7 +66,10 @@ while True:
             dt = datetime.fromtimestamp(msg["date"], TZ)
             d = dt.date()
             t = dt.time()
-
+            if msg.get("text") == "/test":
+                send("🤖 Бот работает!\n"
+                     "Канал успешно подключён.\n"
+                     "Начало подсчёта: 28.12.2026")
             if d >= START:
                 day = state["days"].setdefault(
                     str(d), {
