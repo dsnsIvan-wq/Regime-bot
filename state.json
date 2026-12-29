@@ -1,8 +1,13 @@
 {
-  "offset": 284485976,
+  "offset": 284485977,
   "days": {
     "2026-12-28": {
       "first": false,
+      "second": false,
+      "done": true
+    },
+    "2026-12-29": {
+      "first": true,
       "second": false,
       "done": true
     }
@@ -14,5 +19,5 @@
     }
   },
   "reported": [],
-  "last_check": "2026-12-29T07:46:58.760269+02:00"
+  "last_check": "2026-12-29T10:29:29.041349+02:00"
 }
