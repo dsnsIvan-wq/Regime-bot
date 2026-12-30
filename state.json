@@ -10,14 +10,19 @@
       "first": true,
       "second": false,
       "done": true
+    },
+    "2026-12-30": {
+      "first": false,
+      "second": false,
+      "done": true
     }
   },
   "weeks": {
     "2026-12-28": {
-      "balance": -10,
-      "penalties": 1
+      "balance": -30,
+      "penalties": 2
     }
   },
   "reported": [],
-  "last_check": "2026-12-30T08:57:48.363311+02:00"
+  "last_check": "2026-12-30T10:02:01.960480+02:00"
 }
