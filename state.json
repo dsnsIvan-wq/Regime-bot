@@ -1,5 +1,5 @@
 {
-  "offset": 284485980,
+  "offset": 284485982,
   "days": {
     "2026-12-28": {
       "first": false,
@@ -25,14 +25,19 @@
       "first": false,
       "second": true,
       "done": true
+    },
+    "2027-01-02": {
+      "first": true,
+      "second": true,
+      "done": true
     }
   },
   "weeks": {
     "2026-12-28": {
-      "balance": -90,
+      "balance": -85,
       "penalties": 4
     }
   },
   "reported": [],
-  "last_check": "2027-01-02T08:47:45.645900+02:00"
+  "last_check": "2027-01-02T09:49:07.801188+02:00"
 }
